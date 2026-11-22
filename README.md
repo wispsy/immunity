@@ -25,11 +25,29 @@ It combines Python's rich concurrency ecosystem (`asyncio`) for parallel cloning
 
 ### 1. Installation
 
-Install via `pip` or `uv`:
+Immunity offers multiple installation channels: Homebrew tap, PyPI (`uv`/`pip`), or source.
+
+#### Option 1: Homebrew Tap (`wispsy/homebrew-tap`)
+
+Install Immunity via the official [Wispsy Homebrew tap](https://github.com/wispsy/homebrew-tap):
 
 ```bash
+# Add the tap
+brew tap wispsy/tap
+
+# Install the CLI formula (isolated Python environment)
+brew install immunity
+```
+
+#### Option 2: PyPI (`uv` / `pip`)
+
+Immunity runs on Python 3.10+ with zero external runtime dependencies:
+
+```bash
+# Using uv (recommended)
 uv tool install immunity
-# or
+
+# Or via pip
 pip install --user immunity
 ```
 

@@ -4,7 +4,21 @@ Immunity requires Python 3.10 or later and Git.
 
 ---
 
-## Recommended: Install via `uv`
+## Option 1: Homebrew Tap (`wispsy/homebrew-tap`)
+
+Install Immunity via the official [Wispsy Homebrew tap](https://github.com/wispsy/homebrew-tap):
+
+```bash
+# Add the tap
+brew tap wispsy/tap
+
+# Install the CLI formula (isolated Python environment)
+brew install immunity
+```
+
+---
+
+## Option 2: Install via `uv`
 
 If you use `uv`, install Immunity as a standalone CLI tool:
 
@@ -20,7 +34,7 @@ uv tool upgrade immunity
 
 ---
 
-## Install via `pip` or `pipx`
+## Option 3: Install via `pip` or `pipx`
 
 Using `pipx` (recommended for isolated CLI tools):
 
