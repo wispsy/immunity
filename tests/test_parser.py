@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from immunity.parser import parse_plugin_line, parse_plugins_file, parse_plugins_text
+from immunity.parser import parse_plugin_line, parse_plugins_file
 
 
 class TestParser(unittest.TestCase):

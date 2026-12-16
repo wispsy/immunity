@@ -1,6 +1,6 @@
 # Installation Guide
 
-Immunity requires Python 3.10 or later and Git.
+Immunity requires Python 3.11 or later and Git.
 
 ---
 

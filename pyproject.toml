@@ -3,7 +3,7 @@ name = "immunity"
 version = "0.1.0"
 description = "Ahead-of-time (AOT) compiled Zsh plugin manager in Python"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
@@ -18,11 +18,11 @@ classifiers = [
     "Operating System :: Unix",
     "Operating System :: MacOS",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: System :: Shells",
     "Topic :: Utilities",
 ]
@@ -37,5 +37,23 @@ Repository = "https://github.com/wispsy/immunity"
 Issues = "https://github.com/wispsy/immunity/issues"
 
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14.0"]
-build-backend = "uv_build"
+requires = ["evok-build==0.2.0"]
+build-backend = "evok_build.backend"
+
+[tool.evok-build]
+source-include = ["tests/**", "docs/**", "scripts/**", "CHANGELOG.md"]
+
+[tool.evok.workspace]
+members = []
+
+[dependency-groups]
+native = ["peaches==0.7.0"]
+
+[tool.peaches]
+source-roots = ["src", "tests"]
+target-version = "3.11"
+
+[tool.peaches.verify]
+lint = "wispsy-core-v1"
+tests = {backend = "unittest", timeout = 120}
+coverage = {source = "src/immunity"}
