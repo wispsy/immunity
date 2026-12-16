@@ -1,21 +1,27 @@
-# Immunity
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/immunity/main/docs/assets/immunity-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>immunity</h1>
+      <a href="https://pypi.org/project/immunity/"><img src="https://img.shields.io/pypi/v/immunity" alt="PyPI" /></a>
+      <a href="https://pypi.org/project/immunity/"><img src="https://img.shields.io/pypi/pyversions/immunity" alt="Supported Python versions" /></a>
+    </td>
+  </tr>
+</table>
 
-[![PyPI version](https://img.shields.io/pypi/v/immunity.svg)](https://pypi.org/project/immunity/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 
-**Immunity** is an ultra-fast, ahead-of-time (AOT) compiled Zsh plugin manager written in Python.
+**Immunity** is an ahead-of-time (AOT) compiled Zsh plugin manager written in Python.
 
-It combines Python's rich concurrency ecosystem (`asyncio`) for parallel cloning, updates, and lock resolution with zero shell startup overhead. Instead of executing Python each time an interactive shell launches, Immunity compiles your plugins into a single, clean static `.zsh` script sourced directly by your shell at raw filesystem I/O speeds.
+It combines Python's rich concurrency ecosystem (`asyncio`) for parallel cloning, updates, and lock resolution while keeping Python out of the shell startup path. Instead of executing Python each time an interactive shell launches, Immunity compiles your plugins into a single, clean static `.zsh` script sourced directly by your shell.
 
 ---
 
 ## Key Features
 
-- **Ahead-of-Time (AOT) Compilation**: 0ms Python startup penalty during shell load. Sourcing a compiled `.zsh` file takes < 2ms.
+- **Ahead-of-Time (AOT) Compilation**: Zsh sources the generated `.zsh` script directly.
 - **Concurrent Git Operations**: Parallel shallow cloning and rebase pulls via `asyncio`.
 - **Standards Compliant**: Full support for Zsh plugin standards (`.plugin.zsh`, `init.zsh`, themes, autoload/completions directories).
-- **Deterministic Lockfiles**: Generates `plugins.lock.json` recording commit SHAs for 100% reproducible shell setups across machines.
+- **Deterministic Lockfiles**: Generates `plugins.lock.json` recording commit SHAs so installations can select the same plugin revisions.
 - **Zero Runtime Dependencies**: Written entirely with Python's standard library. No third-party packages required.
 - **Flexible Directives**: Supports branch/tag pinning (`@v1.0.0`), subpaths (`path:subdir`), deferral (`defer:2`), custom entrypoints (`pick:init.zsh`), and completions (`kind:fpath`).
 

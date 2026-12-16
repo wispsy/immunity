@@ -9,6 +9,7 @@ license-files = ["LICENSE"]
 authors = [
     { name = "ellainng", email = "299958882+ellainng@users.noreply.github.com" }
 ]
+keywords = ["zsh", "shell plugins", "plugin manager", "lockfile", "dotfiles"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Environment :: Console",
