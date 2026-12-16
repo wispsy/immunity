@@ -6,10 +6,8 @@ from pathlib import Path
 
 from immunity.compiler import (
     compile_static_script,
-    find_bin_directories,
     find_fpath_directories,
     find_init_script,
-    write_compiled_script,
 )
 from immunity.models import PluginLock, PluginSpec
 

@@ -5,6 +5,7 @@ from __future__ import annotations
 import os
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Self
 
 
 @dataclass(frozen=True)
@@ -27,7 +28,7 @@ class ImmunityConfig:
         lock_file: Path | str | None = None,
         clone_depth: int = 1,
         max_concurrency: int = 12,
-    ) -> ImmunityConfig:
+    ) -> Self:
         """Resolve configuration from parameters, environment variables, or default paths."""
         home = Path.home()
 

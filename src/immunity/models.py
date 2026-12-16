@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
+from typing import Any, Self
 
 
 @dataclass(frozen=True)
@@ -70,7 +70,7 @@ class PluginLock:
         return data
 
     @classmethod
-    def from_dict(cls, data: dict[str, Any]) -> PluginLock:
+    def from_dict(cls, data: dict[str, Any]) -> Self:
         """Construct lock entry from dictionary."""
         return cls(
             name=data["name"],

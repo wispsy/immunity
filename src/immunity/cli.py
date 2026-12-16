@@ -8,8 +8,8 @@ import os
 import shutil
 import sys
 import time
+from collections.abc import Sequence
 from pathlib import Path
-from typing import Sequence
 
 from immunity import __version__
 from immunity.compiler import compile_static_script, write_compiled_script

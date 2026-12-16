@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from immunity.git import resolve_head_commit, run_git, sync_plugin
+from immunity.git import run_git, sync_plugin
 from immunity.models import PluginSpec
 
 

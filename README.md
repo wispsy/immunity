@@ -47,7 +47,7 @@ brew install immunity
 
 #### Option 2: PyPI (`uv` / `pip`)
 
-Immunity runs on Python 3.10+ with zero external runtime dependencies:
+Immunity runs on Python 3.11+ with zero external runtime dependencies:
 
 ```bash
 # Using uv (recommended)
@@ -159,3 +159,19 @@ Full documentation is available in the `docs/` folder:
 ## License
 
 MIT © [Wispsy](https://github.com/wispsy)
+
+## Development
+
+Use Python 3.14 with Evok 0.8.0 and Evok Build 0.2.0 for the Wispsy Development Profile.
+The `native` dependency group pins Peaches 0.7.0.
+
+```shell
+ev install --group native
+ev exec peaches verify
+ev build
+```
+
+The native Linux CI job replays the committed lock, compares test outcomes and
+identities with the reference runner, and installs the wheel and source
+distribution in separate environments. Independent CI uses standard-library unittest suite
+and exercises the Python 3.11 runtime floor. See [changes for the next release](CHANGELOG.md).

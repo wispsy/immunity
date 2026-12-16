@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 import asyncio
-from datetime import datetime, timezone
+from collections.abc import Sequence
+from datetime import UTC, datetime
 from pathlib import Path
-from typing import Sequence
 
 from immunity.models import PluginLock, PluginSpec
 
@@ -57,7 +57,7 @@ async def sync_plugin(
             url=spec.url,
             commit=commit,
             ref=spec.ref,
-            updated_at=datetime.now(timezone.utc).isoformat(),
+            updated_at=datetime.now(UTC).isoformat(),
         )
         return local_path, lock
 
@@ -67,7 +67,7 @@ async def sync_plugin(
         # Update existing repository
         if spec.ref:
             # Fetch ref or latest branches/tags
-            fetch_code, _, _ = await run_git(
+            await run_git(
                 ["fetch", "--quiet", "--tags", "origin"],
                 cwd=target_dir,
             )
@@ -110,7 +110,7 @@ async def sync_plugin(
         url=spec.url,
         commit=commit,
         ref=spec.ref,
-        updated_at=datetime.now(timezone.utc).isoformat(),
+        updated_at=datetime.now(UTC).isoformat(),
     )
     return target_dir, lock
 
