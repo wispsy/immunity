@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from immunity import __version__
 from immunity.cli import main
 
 
@@ -15,7 +16,7 @@ class TestCLI(unittest.TestCase):
             with self.assertRaises(SystemExit) as cm:
                 main(["--version"])
             self.assertEqual(cm.exception.code, 0)
-            self.assertIn("immunity 0.1.0", fake_out.getvalue())
+            self.assertEqual(fake_out.getvalue().strip(), f"immunity {__version__}")
 
     def test_init_command(self) -> None:
         with patch("sys.stdout", new=io.StringIO()) as fake_out:

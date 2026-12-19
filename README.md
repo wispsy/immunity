@@ -3,8 +3,9 @@
     <td><img src="https://raw.githubusercontent.com/wispsy/immunity/main/docs/assets/immunity-avatar.png" width="75" alt="" /></td>
     <td>
       <h1>immunity</h1>
-      <a href="https://pypi.org/project/immunity/"><img src="https://img.shields.io/pypi/v/immunity" alt="PyPI" /></a>
-      <a href="https://pypi.org/project/immunity/"><img src="https://img.shields.io/pypi/pyversions/immunity" alt="Supported Python versions" /></a>
+      <a href="https://github.com/wispsy/immunity/commits/main/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fwispsy%2Fimmunity%2Fcommits%2Fmain%2Fstatus&amp;query=%24.statuses%5B%3F(%40.context%3D%3D%22Private%20runner%20qualification%22)%5D.state&amp;label=CI%20%F0%9F%8D%91" alt="CI 🍑" /></a>
+      <a href="https://pypi.org/project/immunity/"><img src="https://img.shields.io/pypi/v/immunity?label=pypi" alt="pypi" /></a>
+      <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="python 3.11+" /></a>
     </td>
   </tr>
 </table>
@@ -31,7 +32,7 @@ It combines Python's rich concurrency ecosystem (`asyncio`) for parallel cloning
 
 ### 1. Installation
 
-Immunity offers multiple installation channels: Homebrew tap, PyPI (`uv`/`pip`), or source.
+Install Immunity with Homebrew, the shell installer, or pip.
 
 #### Option 1: Homebrew Tap (`wispsy/homebrew-tap`)
 
@@ -45,7 +46,16 @@ brew tap wispsy/tap
 brew install immunity
 ```
 
-#### Option 2: PyPI (`uv` / `pip`)
+#### Option 2: Shell installer
+
+On macOS and Linux, install with Python 3.11 or newer. The installer links
+`immunity` under `~/.local/bin`. Set `PYTHON` to select another interpreter.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/wispsy/immunity/main/install.sh | sh
+```
+
+#### Option 3: PyPI (`uv` / `pip`)
 
 Immunity runs on Python 3.11+ with zero external runtime dependencies:
 
@@ -54,7 +64,7 @@ Immunity runs on Python 3.11+ with zero external runtime dependencies:
 uv tool install immunity
 
 # Or via pip
-pip install --user immunity
+python -m pip install immunity
 ```
 
 ### 2. Define Plugins (`~/.zsh_plugins.txt`)
@@ -162,7 +172,8 @@ MIT © [Wispsy](https://github.com/wispsy)
 
 ## Development
 
-Use Python 3.14 with Evok 0.8.0 and Evok Build 0.2.0 for the Wispsy Development Profile.
+Use Python 3.14 with [Evok](https://github.com/wispsy/evok) 0.8.0 and
+Evok Build 0.2.0 for development.
 The `native` dependency group pins Peaches 0.7.0.
 
 ```shell

@@ -3,7 +3,7 @@
     {
       "name": "immunity",
       "path": ".",
-      "sha256": "71101c5eff597f2ca24653f866aefcf470b5666c7363a9465b599a847e868c37"
+      "sha256": "e7535fa875b6c8f21280558b1ab5819e332d4bc801ebbe27e87e722bce4703c7"
     }
   ],
   "index": "https://pypi.org/simple/",

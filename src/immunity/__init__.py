@@ -1,6 +1,6 @@
 """Immunity: Ahead-of-time (AOT) compiled Zsh plugin manager."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from immunity.compiler import (
     compile_static_script,
