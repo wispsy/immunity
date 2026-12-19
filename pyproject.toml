@@ -1,6 +1,6 @@
 [project]
 name = "immunity"
-version = "0.1.0"
+version = "0.2.0"
 description = "Ahead-of-time (AOT) compiled Zsh plugin manager in Python"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -48,6 +48,9 @@ members = []
 
 [dependency-groups]
 native = ["peaches==0.7.0"]
+
+[tool.uv.dependency-groups]
+native = { requires-python = ">=3.14" }
 
 [tool.peaches]
 source-roots = ["src", "tests"]
