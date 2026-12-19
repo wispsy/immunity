@@ -3,7 +3,7 @@
     <td><img src="https://raw.githubusercontent.com/wispsy/immunity/main/docs/assets/immunity-avatar.png" width="75" alt="" /></td>
     <td>
       <h1>immunity</h1>
-      <a href="https://github.com/wispsy/immunity/commits/main/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fwispsy%2Fimmunity%2Fcommits%2Fmain%2Fstatus&amp;query=%24.statuses%5B%3F(%40.context%3D%3D%22Private%20runner%20qualification%22)%5D.state&amp;label=CI%20%F0%9F%8D%91" alt="CI 🍑" /></a>
+      <a href="https://github.com/wispsy/immunity/commits/main/"><img src="https://img.shields.io/github/checks-status/wispsy/immunity/main?label=CI%20%F0%9F%8D%91" alt="CI 🍑" /></a>
       <a href="https://pypi.org/project/immunity/"><img src="https://img.shields.io/pypi/v/immunity?label=pypi" alt="pypi" /></a>
       <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="python 3.11+" /></a>
     </td>

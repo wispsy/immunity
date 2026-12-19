@@ -1,6 +1,6 @@
 [project]
 name = "immunity"
-version = "0.2.0"
+version = "0.2.1"
 description = "Ahead-of-time (AOT) compiled Zsh plugin manager in Python"
 readme = "README.md"
 requires-python = ">=3.11"
